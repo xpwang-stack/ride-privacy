@@ -24,11 +24,11 @@ th, td { border: 1px solid #d9dee7; padding: .4rem .55rem; text-align: left; ver
 
 <h1>RIDE 隐私政策</h1>
 <p><strong>状态：已定稿，待发布。</strong> 运营主体、联系方式、对外 URL、生效日期与保留期限均已确认（见下），发布动作由持有人执行（把本文件的渲染结果放到 <code>policyUrl</code> 指向的公网地址）。</p>
-<p><strong>用途</strong>：作为 RIDE（HarmonyOS 2in1 应用，包名 <code>com.harmonyr.ide</code>）在华为应用市场（AppGallery）上架时需提交的隐私政策正文底稿，并作为 AGC「隐私标签」填写的内部依据。</p>
+<p><strong>用途</strong>：作为 RIDE（HarmonyOS 手机、平板与 PC/2in1 应用，包名 <code>com.harmonyr.ide</code>）在华为应用市场（AppGallery）上架时需提交的隐私政策正文底稿，并作为 AGC「隐私标签」填写的内部依据。</p>
 <p><strong>生成依据</strong>：本文件不是通用模板，条文所描述的行为均来自对当前工作目录源码与已签名候选包的只读检查，主要依据：</p>
 <ul>
 <li><code>entry/src/main/module.json5</code>（<strong>声明 1 个系统级权限</strong> <code>ohos.permission.INTERNET</code>，用于 R 包源码下载；无用户授权类权限）</li>
-<li><code>AppScope/app.json5</code>（bundleName <code>com.harmonyr.ide</code>、versionCode 270、versionName 0.0.302）</li>
+<li><code>AppScope/app.json5</code>（bundleName <code>com.harmonyr.ide</code>、versionCode 309、versionName 0.0.309）</li>
 <li>候选包 <code>validation/r-desktop-270-networkkeep-20261114-20261114/entry-configure-probe-signed.hap</code> 内的 <code>module.json</code>（只读解包核对：<code>requestPermissions</code> 仅 <code>ohos.permission.INTERNET</code> 一项）</li>
 <li>全部 <code>entry/src/main/ets</code> 源文件的检索结果（无 <code>@ohos.net.*</code>、无 <code>@kit.NetworkKit</code>、无账号/统计 SDK 导入；联网只发生在 R 侧下载，见第四节）</li>
 <li><code>entry/src/main/r/package_repository.R</code>（SHA256 <code>01e295ce…019038</code>，实现了 R 侧 HTTPS 下载路径）</li>
@@ -48,7 +48,7 @@ th, td { border: 1px solid #d9dee7; padding: .4rem .55rem; text-align: left; ver
 <h2>RIDE 隐私政策</h2>
 <p><strong>生效日期</strong>：2026-12-22</p>
 <p><strong>版本</strong>：适用于 RIDE 0.0.309（versionCode 309）</p>
-<p><strong>政策版本 4</strong>（2026-12-22 修订：补充用户剪贴板的写入与读取说明及其用途；适用范围扩至 HarmonyOS 手机、平板与 PC/2in1 设备）</p>
+<p><strong>政策版本 5</strong>（2026-12-22 修订：与客户端隐私同意版本 v5 对齐；补充用户剪贴板的写入与读取说明及其用途；适用范围扩至 HarmonyOS 手机、平板与 PC/2in1 设备）</p>
 <p><strong>运营者</strong>：王枭鹏（个人开发者）</p>
 <p><strong>联系方式</strong>：rideprivacy@163.com（隐私政策：https://xpwang-stack.github.io/ride-privacy/）</p>
 <h3>一、适用范围</h3>
